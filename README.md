@@ -10,7 +10,7 @@
 
 [<img src="https://i.eoht.net/logo/kami_logo.webp" alt="" width="24"> 卡密(Kami)小店](https://eoht.net/serve/sharing/kami)
 
-卡密(Kami)小店的公开商品目录列有 Apple ID、Shadowrocket 小火箭独享号，以及 Telegram、Twitter/X 和谷歌账号，页面标注为自动发货商品。下文按类别整理商品与展示价格，暂时缺货的商品也保留在表中；实际价格、库存和交付内容以下单页为准。
+卡密(Kami)小店的公开商品目录列有 Apple ID、Shadowrocket 小火箭独享号，以及 Telegram、Twitter/X 和谷歌账号，页面标注为自动发货商品。下文按类别整理商品与展示价格，暂时缺货的商品也保留在表中。
 
 需要比较其他账号渠道时，可查看[账号合租与数字账号指南](https://eoht.net/serve/sharing/account-sharing-guide)。小火箭的安装与订阅导入方法可查看 [Shadowrocket 使用教程](https://eoht.net/serve/antiwall/shadowrocket)。
 
@@ -55,7 +55,7 @@
 
 ## Twitter / X 账号
 
-商品页标注为 2019—2025 年的独享老号，支持 2FA / Token 登录；具体交付资料以商品说明为准。
+商品页标注为 2019—2025 年的独享老号，支持 2FA / Token 登录。
 
 | 商品 | 价格 | 购买链接 |
 | :--- | :---: | :---: |
@@ -65,7 +65,7 @@
 
 ## 谷歌 Google 账号
 
-商品页标注为 2023—2024 年的独享老号，支持 2FA 登录；具体交付资料以商品说明为准。
+商品页标注为 2023—2024 年的独享老号，支持 2FA 登录。
 
 | 商品 | 价格 | 购买链接 |
 | :--- | :---: | :---: |
